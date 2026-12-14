@@ -1,0 +1,7 @@
+df["pass"]=df["Marks"]>=60
+df["Bonus"]=df["Marks"]+5
+df=df.drop(columns=["Bonus"])
+df.loc[5]=["Latha","Mca",44,True]
+print(df.tail(3))
+print(df.sort_values("Marks",ascending=False).head(3))
+print(df["Dept"].value_counts())
