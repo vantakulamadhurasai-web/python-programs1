@@ -1,0 +1,4 @@
+fees=pd.DataFrame({"Name":["Asha","Ravi","Zoya"],
+                   "Fee":[1000,0,500]})
+print(pd.merge(df[["Name","Marks"]],fees,
+               on="Name",how="inner"))
